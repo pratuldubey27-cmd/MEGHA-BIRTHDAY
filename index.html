@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>🎉 Birthday Quest</title>
+
+    <!-- Google Font -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Confetti -->
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+</head>
+
+<body>
+
+    <!-- ========================= -->
+    <!-- WELCOME -->
+    <!-- ========================= -->
+
+    <section id="welcome" class="screen active">
+
+        <h1>🎉 Birthday Quest 🎉</h1>
+
+        <p>
+
+            A magical birthday adventure awaits...
+
+        </p>
+
+        <button id="startBtn">
+
+            Start Adventure
+
+        </button>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- STORY -->
+    <!-- ========================= -->
+
+    <section id="story" class="screen">
+
+        <h2>The Story</h2>
+
+        <p id="storyText"></p>
+
+        <button id="continueBtn">
+
+            Continue
+
+        </button>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- BALLOON GAME -->
+    <!-- ========================= -->
+
+    <section id="balloonGame" class="screen">
+
+        <h2>🎈 Balloon Challenge</h2>
+
+        <div class="hud">
+
+            Score :
+            <span id="score">0</span>/15
+
+        </div>
+
+        <div id="gameArea"></div>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- GIFT GAME -->
+    <!-- ========================= -->
+
+    <section id="giftGame" class="screen">
+
+        <h2>🎁 Gift Catcher</h2>
+
+        <p>
+
+            Catch 10 Gifts
+
+        </p>
+
+        <div class="hud">
+
+            Score :
+            <span id="giftScore">0</span>/10
+
+        </div>
+
+        <div id="giftArea">
+
+            <div id="basket">
+
+                🧺
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- QUIZ -->
+    <!-- ========================= -->
+
+    <section id="quizGame" class="screen">
+
+        <h2>🧠 Birthday Quiz</h2>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- FINAL -->
+    <!-- ========================= -->
+
+    <section id="finalScreen" class="screen">
+
+        <h1>
+
+            🎉 HAPPY BIRTHDAY 🎉
+
+        </h1>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
